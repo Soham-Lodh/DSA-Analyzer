@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Pandora">
+  <defs>
+    <linearGradient id="pandora-mark" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3a5a40"/>
+      <stop offset="1" stop-color="#1e2a22"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="url(#pandora-mark)" stroke="#588157" stroke-width="1.5"/>
+  <path d="M16.5 35.5V13h9.2a7.4 7.4 0 0 1 0 14.8h-4.9" stroke="#f3f1e9" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18.3 35.5 32.6 37.7" stroke="#a3b18a" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="34.6" cy="38" r="3" fill="#a3b18a" stroke="#1e2a22" stroke-width="1.5"/>
+</svg>

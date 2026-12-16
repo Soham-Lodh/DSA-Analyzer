@@ -1,0 +1,14 @@
+{
+  "name": "Pandora — Algorithm analysis and visualization",
+  "short_name": "Pandora",
+  "description": "Static algorithm analysis in 12 languages: complexity, inferred walkthroughs, correctness evidence, findings and optimizations.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101612",
+  "theme_color": "#101612",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
